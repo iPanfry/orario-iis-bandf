@@ -1,0 +1,431 @@
+[
+    {
+        "endpoint": "https://jmt17.google.com/fcm/send/ckgLeFwvNE8:APA91bGXk9OU5xffX2KOGB0fZptNLOQoHTZfxMq3gmjDmWAWn_xgzjPVjIn-whBnQ_6Fl2gWaWXrjfe6XRUlJt18FteGtLQ4r4rPWmYbQ_tzOZVfIuiYBU_qdfMrh3nuvqo4Cf1ozvO1",
+        "keys": {
+            "p256dh": "BH5ovIpegBDTC610oLU7wljtCcpGbojIthmZNcfMyo4qKz_jxgb2InIyRaVACFhJ3gWzrcDFs4o_Ny1Qca_Z1Oc",
+            "auth": "VmZbnra54e8K2LN4HvYqaQ"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": true,
+        "updated_at": "2026-12-12 18:14:07"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/fCEmiD6aTYY:APA91bGKUf5adLxtxLX7V0axqQJ2Bd7cHdj8YBvUa2vqVbQJ0nmz7i1rTdi5uwFuXVQZ2hqhxQxiNdLuKzdIP7ptS78GZHMudXtVFS82uKC0WOD6AMkFvnAnJj_Lve8ghdZ1kNH-g4Vq",
+        "keys": {
+            "p256dh": "BCER-Ccfvt4qxY-JsMUkr96WaH30fjuUnul5tR0HeeK35y1T7S9Zl6b6DgbhfZfqSCxDqOYmuXzm8M5k8M_qtrY",
+            "auth": "9dfEUK6qZ37msnPNWjm6cg"
+        },
+        "classe": "5A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-20 15:10:38"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QCJO1Xe-oE9_5dY7d_8tzkY_ToBxmJXjoSrusCpro5ePnBv_5vKozY0f4LMXgcDR7wug-ZMDAvDJzMVypIiQ3BgEFUeoRTythJOB18PdOdVwPkq3qoloDfquk32JZll089Actt080jTth1O9GhhDgea8IUVSbw-n0j8cVjL2hMU",
+        "keys": {
+            "p256dh": "BJ7L1V-E2eDiKFuyBQSJ1oKY_1M-pRf7ED8iPt4251WhnqP688CyOv1w1sgNQw8O_JgpE7_8lo_gJSVBzBIPVnc",
+            "auth": "3QhommxXTelOBgzRFHabpw"
+        },
+        "classe": "1A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-10 23:48:23"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QLeMKy94MvebMpKwtJWi2jR2mGrnwQGen70iPZGlzDkaclntInCNKRNX_2UCMAdkocV8Ea3QyVu2AF61RQjFO3uJm8iyIhnzCIhq6NBrpkUglzodOyAiexMgnxJyJT1ECYzPOwAoNL32zA6HF8HxMvwLCRsI7hDK03w4W7w7WIo",
+        "keys": {
+            "p256dh": "BFRgpBz19BRwjtyth9_88dNSPJyhqG-tYCQHjpAowzhrvEv5jRq9fskeAgL8fOiKWQhc35E1Zd51kO2llCEdZOg",
+            "auth": "6wLLuI9S0ZDeZ7FZhhT5Uw"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-30 10:43:11"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QIdB9dzXOqE2A2t9UMrDVZWai_niXCduetOgGL9mnRBudESpp9mvLC5QbpmCghB-HGu5399tsKHS4ikg87OcFc1pwK22ia-EDFWT7UGQ3K4l0IXH6aiwdRULk8DNAkMCFgG3r-4EECxuYB1AvtHjBlaraEQS-W4oH18CzNrqKd4",
+        "keys": {
+            "p256dh": "BA_FOGZQfZaoUMyrS-o5yjaD1QNEFfExRgpeozMiJM2hGXRGuRfKq7vbSW9-HXUftEnOSFKnIStG6Wl7RigGdMU",
+            "auth": "fxU-mqWkZZ3jTzgAbf8yqQ"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-20 11:34:30"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/cPZljhm476I:APA91bFQh3cshsVyuaptJ-xeXVS1Q7v_hpRq4ijsIAxpBvAqF37Qs8VDXrYY6OZZsW6gHENxVE2XV1ZbgPJ6f_786qtFQ30C6uvlqF-45nJ_JkuaIRRu3x-aV1mhqabF1VN43tFzf043",
+        "keys": {
+            "p256dh": "BHLCRwXtxk3yTVbS8TsSauHxvCgXn5VCEn_WHkmLd8oOnQojnYifIGAu963W-FyE1NJ3CZH8OgdnAg-_vhueYZ8",
+            "auth": "wcXSor1Iu_aoKHTrTbY46Q"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-20 11:37:18"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QCDhfReKKxPfDBYLZtU-abNWlRCycre3Vy3pQIZcLMT4JZW-asqGwuvo8Po1MsYV-mVWgwIzxCiGr4Syx8TvGoJXi1hAYicbyt1KeJh6cszeEvtuLDCu-hDQp1vn4iVdHc0fk9AhAV5Ogqg6ZfCawRG3oDkx988pgwnfp7JUKMs",
+        "keys": {
+            "p256dh": "BLcL8Q-Z-6HdfLTIZGFJ6MPRxdG9FJAbxvl3DHP8Jtd-4MtXf6WKEygKPdEUdJmpKvpnaQlG1LNrdIUY_DFi7Xs",
+            "auth": "ScX8INXNQcU-oS6r-Q7IBw"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-21 10:15:28"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QNnKd2uoNzQvaKIfR-qL1S9j-H42hwnpaMhw2aYLpWiGuhzToXIyeFeunAsxcr3dKcxdOg5JZwO64NUE_ZWIfAqA2rlqG48EwwhURBgq6SaUxFXpzcWJZ1Lbfilaspd2FZZefAun2cXGn4Z3oaaAIhRkuF8guzkHvlutTc_VXAQ",
+        "keys": {
+            "p256dh": "BIlEsPJmRo15nutRiVDXcmfF7mIbPp5IZ_B1jlDVqDL2_YWmPdwjr3Kibs5LOTHAHg6z-gYbF8Jd75WgIUufkI4",
+            "auth": "Y3PbITieUtOe81iCrP3zbg"
+        },
+        "classe": "3E L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-21 07:01:37"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/cxFVsiZIw68:APA91bFGBfTKQKO1EhV4qlqhiTScmI2-jW0WVYhpXvH7TBNhgQTn0ECAzgXtyV1bq-emEnalR_LIM0iarm6MmX9MomfMUC4c25cZkcwofiRkRLe93LoD42P1r1pVrzBkurIuHC_Y6YZb",
+        "keys": {
+            "p256dh": "BI6qJe5h-JG7LHxfXmCrNTNEAJEt7nQ3yxUNAjeG8FaHNwbCdijff8hZwa2YTuzHVHsHZScCJtfF_uN1hDVZjwI",
+            "auth": "quNmS0RXXdp-eLgY9b7-bA"
+        },
+        "classe": "5A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-26 11:12:06"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/dEt81xUYiWs:APA91bHq1qkOcQAG7MrEox4x-nQ2r6WT7R_j2O-ulu_K1Ng-GphH8tCmt3WCj6g6Woezn8x9NRJHjmTeW88lf1bx2T3IdeI6RilFnCLY_aQCp8tqHJ7HupndesYs4GV77jlUG3g5nhI0",
+        "keys": {
+            "p256dh": "BN20ZkxVUsh_kFIWMXjhCoQnUUCCKeqsA9zSheCyQnQJFM_9Q8JVN6VyxNiKii-UssNJ1ezaOXIr40vNTtzProw",
+            "auth": "h99qoFWAvNTdbRg4I_QS8w"
+        },
+        "classe": "3F L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-22 22:35:23"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QJWCwBxGVUZonxXazWyV6zLjm2ZekyBq0ZN7ubJwpCZjfJfU3X2l_NQkge0Ja-DkP-7RO0mIoTcaAZhg8yBEzelyiBHhSIryWPVkBfz_9sWr4E8veEeZjCVMPH5oi3kLbzDgKMBvs9je0mH4kj0TwB72LoiL09OO9zLwNVqfoMU",
+        "keys": {
+            "p256dh": "BCOYMPvAGh3KFElcKlSPJMwHYvMk0vMMwvSQoSfKJwrej4Z7CG99XG-4OEGo2Idb-JnWaVbknIAvsC7BM-VJXpI",
+            "auth": "q2I7KTh8kKPFbMRmHADU5Q"
+        },
+        "classe": "1D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-20 17:13:07"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/ckWXl78BRaw:APA91bHoF3wKCYo7y8LyShUtJ27Api0SN0XBfJMld81USkK4L1OeJiUYXSy6q_QvlhbemfGlX49MrjY8jlMipthpgyZCU3KQIeIia6zlFR0f_914myE9sX-_48NWwuWHqH6j2YmzzuP5",
+        "keys": {
+            "p256dh": "BOgiVYYkCrDO0OigXYdBUV59kSFJBVwB1lqjRV1pXknk3jALdhsDvtV16Ofv-cSAgWslQyupgoMs-RyUXtDURpM",
+            "auth": "OKQJvkwnrAnTp01VM8iMzA"
+        },
+        "classe": "1C L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-22 22:53:10"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/fJ-UKTrgUJI:APA91bF5RGKUpn4ef_g2eEqaNgrbHQLiEDD7_IPEFzNp1mrMfFKSu6dRzjUZ_VvWQqTVmjM7tSsOo1VnU8cbi3HcsrwROB00DUDQYAqCwMVqHyYot8Q5b6ronNloUd1klSwvWkrxeHtC",
+        "keys": {
+            "p256dh": "BNECoNyYJpg-RGKLjsVnd8nUHskDrFemp3FziOkExASeLmA5tzsoY_diSv_GXOpcKNMAPzZgGRhy-tLA3lYFk4E",
+            "auth": "SkvwJAhJUi4KcBVO83FuSg"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-22 08:53:32"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QI8M7aIgJCPwjd28KoeamLWrdurdpxC0iCPNAp0i3zfNo51uo0LRPvpzBhin2fDgH65ZLjmPArGbsTrWx_KLqrSUqPllgccx4wWgUxrcdAHeM2F3PuP6VYAjaThj27ZxyyxfXJNNyQn_dqu2xPaP17UsLHXbzp427BPoDEolxZ8",
+        "keys": {
+            "p256dh": "BBVeSAjuAxnboNugeoJHWB6aMKDr4dFMFQ0IGG5MoNuqI69bP9Aiec8czAxK2oI23tku3yWypZLVHk5gJo8Ak_Y",
+            "auth": "9gNjTn-N69sSDI33cFZmvA"
+        },
+        "classe": "3E L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:30:13"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QB1hb9gs1AsszSo8_TnwXXpBwFwqZmQHxHY2r4ASfhIz8VusUqK8yICJUqHEHWZDfJhFXerIZl1wO2Mya8EVA-43ZfWe95UzIipR7jVm-bStLuinsNExbGKM-ONvBMK3z6FyPNYA-4yY6_B1AS5SR3EtuJ01xwVTlmk89uc4Dyw",
+        "keys": {
+            "p256dh": "BJXlESgSdTT7F1M09PIY6y9bAybFPpHg0pmbuCOJwlGsYsMqdLJmXHMzJrpddztseoZyOSWv5lQrTZTgMF2YAlo",
+            "auth": "VwF4ZFXpt6QTY8Jk8o5d5Q"
+        },
+        "classe": "5E L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-21 07:40:53"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/dRbhAq_m1e0:APA91bHtFuIyjMFppEfrnpvTtAk9TBvpV4D0gE4Q-SEPgwwap2jfvM-mkQIgEPjC1tgPg8nrI156JyUxwZn1vQwvXfgnhHG5uKBePBNvtBWfbur_HLh7C2Bb9ypIkYmpU4gnWrYO1RLF",
+        "keys": {
+            "p256dh": "BHoqOfRYL-y_5aQwWpDEAcSBsARe3ZSOS-ZCJhKgXr_Q7ZeOTvLzj9vWbOLEf6ciey18bMoRXQH6URRygQgTWyc",
+            "auth": "MWgAXMoFHqlJhlnbkOfFsQ"
+        },
+        "classe": "2D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-22 09:31:56"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/ceyTqsW0KNU:APA91bEcKJzUp2PTdj9ysdoZM1VTLNPnsStP4XEQbSw4spTiNLJlw81qZZiPVzJKE2cN_mfV7aUfMXIblodv0DKXx5ZJkRSnYvU_Bnxmx1-0cFhdpKxq-jqBEDt8tSl3cd8xeSnmGcH3",
+        "keys": {
+            "p256dh": "BEKM6My33lem-5avqvv4RGil8rQujLh7W7XCWGnDgiXiPZtsPL0OKByMHG9fXG2dc5O-FKYVOL7bGemz8dFCK9Y",
+            "auth": "7Xk4fgtbfU2L5Qu6nv55Ag"
+        },
+        "classe": "4B L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-20 12:32:08"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QDdbD-vqT5pAihxwMbOdOxjo3c1EGMhYcHzcs6dSFfFYtW4vXfkwNTPRMpUifRNpRD1xeF59AY2lYGBKBzIGflIBQaHjkihOXm8SzXsIh3Xs9kCN5zOpAvz-GWsrFFE4SkZ3TnpOUUeRA6D1PNo4TcFnQ9alMnvADhihOPNr2oQ",
+        "keys": {
+            "p256dh": "BOfWDZezYY7Eer75vpEjDecr315vOFcbiaICyxIt8p4u8MuwWAero2M6krb5b9-F55vHqM_1DaIqtKIDyb8JHzg",
+            "auth": "r5pRfY2R6zEWQCcRmwss3w"
+        },
+        "classe": "4F L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-23 20:16:18"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/cf9CgvBSfm0:APA91bE8tus_gLYaa0eUVYG0cicfKttILD88Zbuu7j9-Q4stiUpDSwIzPzWfNORj5tQxEEVcsr3ANeq5xyZSLb-QmMfLeBiOAFD0fWdhRs8hbprzFZRxiAADTcjLzOmECCg4p-3uecy2",
+        "keys": {
+            "p256dh": "BC1lmw5c7OHrH38wxtQtKnUI-5GtljWJG76ez3uz1LMeWLkJ-6iEt8_Yk7b0kicWwfDiwzjOUbthOlFjZaCXgAo",
+            "auth": "MLS8rj3QU6jtnvCANOji0w"
+        },
+        "classe": "5F L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-27 13:33:44"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/egDs-_j8AxA:APA91bFMakJX0JjvGH6Vlkjo-Qe55NiNL0Jnzta24PDrSwHPjqrEiLMIO0LnBXfrbO0cXaq5jInJ4VpZ0cWX3HkP9vIEyMIjU4SE_fGF_DlrapWq_XtZQ03EZ7CH2N44GVrkkT5Oo_yW",
+        "keys": {
+            "p256dh": "BH8nTdSMQoS5XVGYvWNRwOkl8whM2cPPKR5qYMUPMBk7reM-_N5omP0SQPo5wMONf5Yb0Urx6yxGRyazl5jz0-4",
+            "auth": "1uIv9fmfMZsQvLMEZXWIoA"
+        },
+        "classe": null,
+        "docente": "FABRINI IRENE",
+        "NCAStatus": false,
+        "updated_at": "2026-12-20 17:52:05"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QH93gaoG4pkq1latA4mA_3nrc_98xseph9Z7lZm8PuBq4zwa-iwWf5AJRoL9cXaj8hD3qS-wAsfO1Q9IG_7P0UxV8JoOkeJ3GO0j57TmajpJ-KZNI_jRzpPnRbnyZ1LGdgiAxlrEmbIPQRx9PB5eXqI6Lf8ACcffkgIH1LhmLtM",
+        "keys": {
+            "p256dh": "BLjqarZdO3dVFsREeE3xWl_PmGppNyv1n9N0zdNHVCQmc9QBPsfEzE1f17gw55ez23wb1o5-SBO6prjHEzeY7Io",
+            "auth": "xiOV4Y3SP99L2lG6syk2Cg"
+        },
+        "classe": "4D L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-12 18:15:05"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QCUBGzAy3YXb__DNwCUYW77xA62ZqTubcab_8vk0rSI2LpvvL7V9BNXw-XjdvFamkN1PwIrYXyekHsDriEUjIjP_UPjxIhaVthjwG0cKx94gw8bgURfS4WRs9uWrgEGwilIFJLVXAeUIYwVq4PTHQ2voyOgikIL-k8InCw6QUPw",
+        "keys": {
+            "p256dh": "BBYNEJim5yUvK_fwBJvyU8NAFFRT3_7_lq_L2Dcd-5YxL-Ahz-SJQ_raU62-SvYmEWyG_dM1mH8RJSKnK-QQKLc",
+            "auth": "8xrCmm_bDvtj5qeLZz356w"
+        },
+        "classe": "2C L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-18 07:56:32"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/dTODGO6mb0I:APA91bFNYM0G2MXeTgHCLH_2hfZk4S2Cm6Z_Ojzlc5bULpcGZq3iKSZZriOtrAN4CD0u4_DbKiBN0L8CXiraKdmWpp3fTvBCEsQ_bPAVVBu-_SlH8BKPbhZBbUmHO_TCnH_2ZV66Q8y4",
+        "keys": {
+            "p256dh": "BBy_lf1xTjt43iFaGfeBXAup8jRQOIa_CZbrq1MUGlEaw4O9Mi1XgLZBHkGNhcVp9XsTd33eUCRJUOhMSx8tWGk",
+            "auth": "awm3j3m7W2ljpoppqtBhLQ"
+        },
+        "classe": "1A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-09 11:34:45"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/fIrn2sBiH2U:APA91bEqjhj8lI4CjsOrEEYCTWl9Mhnw8-NS1GaPRu3jk-06aUhSwltgLRWY-AxO4BIG08JUKyKAlMA93_gdLwaytdkRH7G5iX_--xZsynkr6eDVEpQyaai8AZrLECvIm4vM8Uf9XQ1Q",
+        "keys": {
+            "p256dh": "BBALFNQSHAAj1MiFqaKum4zcWn9UB7kh1zm9htnIvwpgdV9QmMd7rBx0SFn4S_GqkZAjCL6XCC3VjEMRxyCzazU",
+            "auth": "DhLqyLpWAL25ZRUMMdT6Dg"
+        },
+        "classe": "5A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-11-30 10:50:32"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QPZaQQ0UGKbsvvndvu9qNTuIfBvdiNE9QRXnTWsfCiFuWxzHXHHhMSjG3C3QQyvdrW-k3j3__yM1oOlQzmU0WEoARfJsNPpUOB-0voEZ4304luO6bNMsaK85b2Ru9TRGjUNDT_9HVuooc9jlFNaRpBGtg4g9FqB0H3CBzpUOuME",
+        "keys": {
+            "p256dh": "BL8yU0fkFcN1SSJ81cr2H1NKj8BUgwDNQloGevdwH_sV5QxBOfHUP7oiL80n5ZPJ4Jrf-yX-uyQP655c7Kb9RYY",
+            "auth": "OXmTQTjlA6AVPOyYTnR1Lg"
+        },
+        "classe": "4A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-21 10:21:23"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QJU9QxcEKZgko1aWbvx33SLrVLl6lAUYa1YKxDvhbJ90FTvr2LlkoYErhVr2nLDF4MnL3a1es0PjONzLhSsWxS6MMxouaSWdhu0XmC2FQggPRSAs4YGDjp6wMVPtUU7lKwt2iPNf-iXi1e-ichLoo7lpDvRt4igunFcfjNA_CRI",
+        "keys": {
+            "p256dh": "BLZkfg981otwIENt4Us5mmmZZJukavlrBtydoAhrMjyGUwqkcRJIc8PbA7mhRi96LNt0zOP9FvWXlwgib3DwMvk",
+            "auth": "kBPXt1Kws9PnmMjDrY-1jg"
+        },
+        "classe": "3E L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-08 18:14:18"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QEGzs8HNVviBoDeQ3bUwbRdij4TG_Lqve3X2DLOS8Qd3pH1DLC2kVEn11xk1rhCbqFAl2wTS9OvTGGCkXnVQJALWtKth1U9mEq1O7btfwL_2zEmfN40Tn5tg9ARaQ1bqYSpTqDac3el3jxwYcDeXak30KG-9cPrVviJWxO-mnHk",
+        "keys": {
+            "p256dh": "BJ6lPBGL8qnfn7yFNxY7K4F1SHcRMStTueMdLR19_HGVol0m5PSn4PXLJFAdcqS9skqUrSbqSoQGht4usWTxE0c",
+            "auth": "pdKnNJDKRfadBkhAYOTFjw"
+        },
+        "classe": "5C L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-13 22:33:35"
+    },
+    {
+        "endpoint": "https://web.push.apple.com/QJrOcUjsLVONlUb9R1Y_Gy_Xg9GQPn2K3mz61vPSSXQm7pUJ8z239JEbZsboicBJfS_T6n1bwFFGNhzPA5RlDL2zk-RymeES-8TTO3igtVBxLVVp7ujNSQ5DvH9s8DuY-C9m_G4VzC9nZIRCyI3FiH40ZtLiPnE6nlfI-LxfYxU",
+        "keys": {
+            "p256dh": "BCyf4zbAT68EqE-AaV4a2NfZmKNuNQMXwAghhbzvVzD879_iOp7FFxeiY3tlV90cQ20ORAGkZFQtrKiSTXhPCmM",
+            "auth": "dSrPNfAf3UUshz4o5xmYiA"
+        },
+        "classe": "1A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-22 07:52:54"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/f7J2YT8-Zho:APA91bEe2rE_kyInzwgeG3SorwicqE4g1kw_R8yKiJ1BaFkstWhmcA-5tVq17_kMv05w7OVHpTY5VZktgHGuFAwfuVhoXDYT5ZXl8qyothqxCJD5ijd6tOOvLosQ2G0gyubk79IHMYqc",
+        "keys": {
+            "p256dh": "BEJUW51sIMf17gzuvczOHrJbwVJD8wrJ9UpaQHbFL6GVkO2jt4ap0ztgeuy0IlQ-k7rJAWNpDtILoZEAOe239dY",
+            "auth": "cdLHuk2vQxcobnvotNJk1Q"
+        },
+        "classe": "5A L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-18 10:48:32"
+    },
+    {
+        "endpoint": "https://example.com/push/test",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": "1A L",
+        "docente": null,
+        "NCAStatus": true,
+        "updated_at": "2026-12-16 11:34:48"
+    },
+    {
+        "endpoint": "https://example.com/push/x'",
+        "keys": {
+            "p256dh": "A'",
+            "auth": "B"
+        },
+        "classe": "1A' L",
+        "docente": null,
+        "NCAStatus": true,
+        "updated_at": "2026-12-16 11:34:48"
+    },
+    {
+        "endpoint": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "keys": {
+            "p256dh": "a",
+            "auth": "b"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:35:57"
+    },
+    {
+        "endpoint": "https://example.com/push/dedup-test",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": "1A L",
+        "docente": null,
+        "NCAStatus": true,
+        "updated_at": "2026-12-16 11:37:51"
+    },
+    {
+        "endpoint": "https://example.com/x' OR SLEEP(3)-- -",
+        "keys": {
+            "p256dh": "a",
+            "auth": "b"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:37:52"
+    },
+    {
+        "endpoint": "not a url",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:38:33"
+    },
+    {
+        "endpoint": "http://127.0.0.1:1/x",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:38:33"
+    },
+    {
+        "endpoint": "file:///etc/passwd",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:38:33"
+    },
+    {
+        "endpoint": "gopher://127.0.0.1:6379/_PING",
+        "keys": {
+            "p256dh": "AAAA",
+            "auth": "BBBB"
+        },
+        "classe": null,
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-16 11:38:34"
+    },
+    {
+        "endpoint": "https://fcm.googleapis.com/fcm/send/dzBmt9P5OUo:APA91bGiZJwh1rX5hF2D3C1JGiTzlKhpSaX_GJ5HOydfY2yy3eVG98r0HIw4GfETjP_GH0VEtwOjJoYP24ZwDoFKpxu9iwyS_Ajtr3TEOs6A3ERIN_h6prCI81LqdpD3EmxySfX54154",
+        "keys": {
+            "p256dh": "BGd5_zmBPAQGzdxYuzlI_QSQA0Vfx-KRtXdqmWacKt0PV9mRVttYwxeE_E8nDsLJ6u0YG-69geOs8XaaO9Z1TB8",
+            "auth": "v1YFHtR8060zMbnsNbRkLg"
+        },
+        "classe": "1C L",
+        "docente": null,
+        "NCAStatus": false,
+        "updated_at": "2026-12-21 22:43:15"
+    }
+]

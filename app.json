@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "orario-iis-bandf",
+    "slug": "orario-iis-bandf",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "orarioiisbandf",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.ico",
+      "name": "Orario IIS Borsellino Falcone",
+      "shortName": "Orario IIS B&F",
+      "display": "standalone",
+      "backgroundColor": "#FFEFD5",
+      "themeColor": "#000000",
+      "startUrl": "/",
+      "orientation": "portrait"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "35357e63-c977-4c3f-b836-581eee8b8011"
+      }
+    },
+    "owner": "iis-borsellino-falcone"
+  }
+}

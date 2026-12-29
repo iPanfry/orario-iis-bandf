@@ -1,0 +1,6 @@
+Gmail / cron-job.org
+e-mail: iisbandf@gmail.com
+password: Lx8NfCCM4d4Gi4baavBcCKYL02RV5V8TLLlLZKxVi2WcWMHnVBDR7zuJCoW3P7jeYnKM2ffqZWnUSYM506wV8vymqIr731hbhDbZ
+
+Token Bearer Notifiche
+token: Lx8NfCCM4d4Gi4baavBcCKYL02RV5V8TLLlLZKxVi2WcWMHnVBDR7zuJCoW3P7jeYnKM2ffqZWnUSYM506wV8vymqIr731hbhDbZ
